@@ -1,0 +1,4 @@
+# Local env with secrets (copy from .env.example and fill in)
+.env
+# Python
+__pycache__/
